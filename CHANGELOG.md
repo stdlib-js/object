@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-07)
+## Unreleased (2026-12-12)
 
 <section class="issues">
 
@@ -24,6 +24,7 @@ A total of 3 issues were closed in this release:
 
 <details>
 
+-   [`3a4765c`](https://github.com/stdlib-js/stdlib/commit/3a4765c13676e7d78b72feb7ee61e4e041e8f5fc) - **bench:** add benchmarks [(#12227)](https://github.com/stdlib-js/stdlib/pull/12227) _(by Philipp Burckhardt, Athan Reines)_
 -   [`aab3c9f`](https://github.com/stdlib-js/stdlib/commit/aab3c9f3270365ef2d295a28225a20c594c190b7) - **chore:** fix JavaScript lint errors [(#16742)](https://github.com/stdlib-js/stdlib/pull/16742) _(by Shresth Singh, Athan Reines)_
 -   [`9dab10f`](https://github.com/stdlib-js/stdlib/commit/9dab10f42477d447f393a6a2861a13f0d803fa9f) - **chore:** fix JavaScript lint errors [(#16729)](https://github.com/stdlib-js/stdlib/pull/16729) _(by Aryan Sachin)_
 -   [`78ad2fa`](https://github.com/stdlib-js/stdlib/commit/78ad2fa5dbb12ce808dec93197d5343745ff91b8) - **docs:** normalize trailing newlines in REPL help texts [(#16420)](https://github.com/stdlib-js/stdlib/pull/16420) _(by Philipp Burckhardt)_
